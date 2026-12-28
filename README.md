@@ -1,21 +1,25 @@
 ### Hi ! 👋
 
-
-<!-- ANIMATED WAVING HEADER -->
+<!-- ANIMATED TYPING HEADER -->
 <div align="center">
-  <img src="https://vercel.app" width="100%" alt="Header Banner" />
+  <a href="https://github.com/ashyibo23">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&width=700&height=70&lines=Offline+RL+Researcher;Policy+Optimization+%26+Alignment;Debugging+policy+collapse...+again."
+      alt="Animated Header"
+    />
+  </a>
 </div>
 
-<!-- ANIMATED TYPING SUBHEADER -->
 <div align="center">
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Reinforcement_Learning-7AA2F7?style=for-the-badge" alt="RL" />
+  <img src="https://img.shields.io/badge/Gymnasium-1A1B26?style=for-the-badge&logo=openai&logoColor=7AA2F7" alt="Gymnasium" />
 </div>
 
 <br/>
 
-<!-- TWO-COLUMN WEBPAGE HERO SECTION -->
+<!-- TWO-COLUMN HERO SECTION -->
 <table>
   <tr>
     <td width="48%" valign="top">
@@ -37,7 +41,7 @@ class Researcher:
         self.focus = [
             "Offline Reinforcement Learning",
             "Reward Shaping",
-            "Hyperparameter Tuning"
+            "Hyperparameter Tuning",
         ]
         self.daily_goal = (
             "Train the agent to play the game, "
@@ -46,49 +50,6 @@ class Researcher:
 
     def status(self):
         return "Debugging policy collapse... again."
-```
-
-  </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- TECH STACK BADGE BAR -->
-<div align="center">
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="PyTorch" />
-  <img src="https://shields.io" alt="RL" />
-  <img src="https://shields.io" alt="Gymnasium" />
-</div>
-
-<br/>
-
-<!-- LIVE GITHUB ANALYTICS DASHBOARD -->
-<h3 align="center">📊 Live Telemetry &amp; Activity</h3>
-
-<div align="center">
-  <img height="175" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="175" src="https://vercel.app" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<!-- LIVE CONTRIBUTION GRAPH -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" alt="Activity Graph" />
-</div>
-
-<!-- ANIMATED WAVING FOOTER -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" alt="Footer Banner" />
-</div>
 
 
 
