@@ -69,38 +69,6 @@ class Researcher:
 
 <br/>
 
-<!-- LIVE GITHUB ANALYTICS DASHBOARD -->
-<h3 align="center">📊 Live Telemetry &amp; Activity</h3>
 
-<div align="center">
-  <img
-    height="175"
-    src="https://github-readme-stats.shion.dev/api?username=ashyibo23&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Stats"
-  />
-  <img
-    height="175"
-    src="https://github-readme-stats.shion.dev/api/top-langs/?username=ashyibo23&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages"
-  />
-</div>
 
-<br/>
 
-<div align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=ashyibo23&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-</div>
-
-<br/>
-
-<!-- LIVE CONTRIBUTION GRAPH -->
-<div align="center">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ashyibo23&theme=tokyo-night&hide_border=true"
-    alt="Activity Graph"
-  />
-</div>
