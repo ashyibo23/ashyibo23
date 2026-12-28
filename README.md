@@ -1,8 +1,22 @@
 ### Hi ! 👋
 
 
+I focus on Offline Reinforcement Learning and Reward Engineering—training policies from static datasets without blowing up the simulator.
+• 🎯 Focus: Offline RL, policy optimization, & alignment
+• 🛠️ Daily Grind: Hyperparameter tuning & reward shaping
+• 🧩 Goal: Agents that master the task instead of hacking the physics
+	python
+class Researcher:
+    def __init__(self):
+        self.focus = [
+            "Offline Reinforcement Learning",
+            "Reward Shaping",
+            "Hyperparameter Tuning"
+        ]
+        self.daily_goal = "Train the agent to play the game, not hack the reward function."
 
-<img src="https://github-readme-stats.vercel.app/api?username=ashyibo23&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=151515">
-<img src=https://github-readme-stats.vercel.app/api/top-langs/?username=ashyibo23&theme=tokyonight>
+    def status(self):
+        return "Debugging policy collapse... again."
+Use code with caution.
 
 
